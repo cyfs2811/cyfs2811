@@ -35,7 +35,7 @@ I'm currently looking for opportunities to gain professional experience, apply m
 ## 📫 Contact
 
 * **LinkedIn:** [Christopher Yhair Fernandez Sanchez](https://www.linkedin.com/in/cyfs2811)
-* **Email:** [fer.cyfs2811@outlook.com](mailto:fer.cyfs2811@outlook.com)
+* **Email:** [c.fernandez.sanchez@outlook.com](mailto:c.fernandez.sanchez@outlook.com)
 
 <!--
 **cyfs2811/cyfs2811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
