@@ -1,4 +1,41 @@
-## Hi there 👋
+# Hi, I'm Christopher Yhair Fernandez Sanchez 👋
+
+🎓 Multiplatform Application Development (DAM) student
+💻 Focused on software development
+📍 Madrid, Spain
+
+## 🛠️ Technologies & Skills
+
+* **Java**
+* **JavaScript**
+* **HTML**
+* **CSS**
+* **SQL / MySQL**
+* **Object-Oriented Programming (OOP)**
+* **Database Fundamentals**
+
+## 📚 Currently Learning
+
+I'm currently developing my skills in software development through my DAM studies and practical projects.
+
+I'm particularly interested in building applications, working with databases, and improving my programming skills.
+
+## 🚀 Projects
+
+I'm currently starting to build my first academic and personal projects.
+
+This section will be updated as I develop and publish new projects.
+
+## 🎯 About Me
+
+I'm a DAM student interested in software development and information technology.
+
+I'm currently looking for opportunities to gain professional experience, apply my knowledge in real-world environments, and continue growing as a software developer.
+
+## 📫 Contact
+
+* **LinkedIn:** [Christopher Yhair Fernandez Sanchez](https://www.linkedin.com/in/cyfs2811)
+* **Email:** [fer.cyfs2811@outlook.com](mailto:fer.cyfs2811@outlook.com)
 
 <!--
 **cyfs2811/cyfs2811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
